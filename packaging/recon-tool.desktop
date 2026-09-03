@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Recon Tool
+Comment=Personal OSINT lookup: usernames, breaches, domains, files
+Exec=/home/CHANGEME/recon-tool/dist/RSeconTool
+Icon=/home/CHANGEME/recon-tool/packaging/recon-tool.png
+Terminal=false
+Categories=Network;Utility;

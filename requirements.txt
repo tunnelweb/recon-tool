@@ -1,0 +1,9 @@
+requests
+python-whois
+dnspython
+Pillow
+pypdf
+python-docx
+fpdf2
+phonenumbers
+colorama
